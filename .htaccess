@@ -1,0 +1,4 @@
+#PassengerEnabled on
+#PassengerAppType wsgi
+#PassengerStartupFile passenger_wsgi.py
+#PassengerPython /var/www/u3511804/data/www/glianets-flowers.ru/flaskenv/bin/python
