@@ -1,0 +1,16 @@
+import sys
+import os
+
+# Путь к проекту
+project_root = 'ywww/glianets-flowers.ru'
+sys.path.insert(0, project_root)
+
+# Переходим в папку проекта
+os.chdir(project_root)
+
+# Импортируем приложение
+from app import app as application
+
+# Для отладки (можно убрать после проверки)
+if __name__ == '__main__':
+    application.run()
