@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Глянец | Интернет-магазин цветов в Ростове-на-Дону</title>
+    <meta name="description" content="Авторские букеты и свежие цветы с доставкой по Ростову-на-Дону. Создаём настроение с 2020 года. Закажите букет онлайн круглосуточно.">
+    <meta name="keywords" content="цветы, доставка цветов, букеты, розы, тюльпаны, Глянец, цветы Ростов, интернет-магазин цветов">
+    <meta name="author" content="Глянец">
+    <meta name="robots" content="index, follow">
+    
+    <!-- OpenGraph теги -->
+    <meta property="og:title" content="Глянец | Интернет-магазин цветов">
+    <meta property="og:description" content="Авторские букеты и свежие цветы с доставкой по Ростову-на-Дону">
+    <meta property="og:image" content="/images/logo.webp">
+    <meta property="og:url" content="https://glianets.ru">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Preconnect для шрифтов -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS анимации -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper для слайдеров -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main>
+        <!-- Герой-секция с баннером -->
+        <section class="hero-section">
+            <div class="swiper hero-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide hero-slide" style="background-image: linear-gradient(135deg, rgba(128,0,128,0.1), rgba(218,112,214,0.2)), url('/images/main-banner.webp');">
+                        <div class="container hero-content">
+                            <h1 class="hero-title" data-aos="fade-up" data-aos-duration="1000">Цветы, которые <span class="highlight">говорят</span> за вас</h1>
+                            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Авторские букеты из свежайших цветов с доставкой за 2-3 часа по Ростову-на-Дону</p>
+                            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                                <a href="/catalog.html" class="btn-primary">Смотреть букеты <i class="fas fa-arrow-right"></i></a>
+                                <a href="/about.html" class="btn-secondary">О нас <i class="fas fa-leaf"></i></a>
+                            </div>
+                            <div class="hero-stats">
+                                <div class="stat"><i class="fas fa-clock"></i> Доставка за 2-3ч</div>
+                                <div class="stat"><i class="fas fa-leaf"></i> Свежие цветы</div>
+                                <div class="stat"><i class="fas fa-palette"></i> Авторские букеты</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!-- Преимущества магазина -->
+        <section class="features-section" data-aos="fade-up">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+                        <h3>Быстрая доставка</h3>
+                        <p>Привезём букет за 2-3 часа в любую точку Ростова и пригород до 15 км</p>
+                    </div>
+                    <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+                        <h3>Свежие цветы</h3>
+                        <p>Ежедневная поставка цветов из лучших голландских и эквадорских питомников</p>
+                    </div>
+                    <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                        <h3>Авторские букеты</h3>
+                        <p>Уникальные композиции от наших флористов, работа по вашему фото</p>
+                    </div>
+                    <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <h3>24/7 поддержка</h3>
+                        <p>Принимаем заказы круглосуточно, поможем с выбором букета</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок категорий товаров (расширенный) -->
+        <section class="categories-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Выберите свой букет</span>
+                    <h2 class="section-title">Наши категории</h2>
+                    <div class="title-divider"></div>
+                </div>
+                <div class="categories-grid">
+                    <a href="/catalog.html?category=roses" class="category-card" data-aos="flip-left" data-aos-delay="100">
+                        <div class="category-image" style="background-image: url('/images/rose.webp');"></div>
+                        <h3>Розы</h3>
+                        <p>Классика, которая всегда в моде</p>
+                        <span class="category-link">от 1500₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=tulips" class="category-card" data-aos="flip-left" data-aos-delay="200">
+                        <div class="category-image" style="background-image: url('/images/tulip.webp');"></div>
+                        <h3>Тюльпаны</h3>
+                        <p>Весеннее настроение</p>
+                        <span class="category-link">от 1200₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=peonies" class="category-card" data-aos="flip-left" data-aos-delay="300">
+                        <div class="category-image" style="background-image: url('/images/peony.webp');"></div>
+                        <h3>Пионы</h3>
+                        <p>Нежность и роскошь</p>
+                        <span class="category-link">от 2000₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=chrysanthemums" class="category-card" data-aos="flip-left" data-aos-delay="400">
+                        <div class="category-image" style="background-image: url('/images/chrysanthemum.webp');"></div>
+                        <h3>Хризантемы</h3>
+                        <p>Осеннее очарование</p>
+                        <span class="category-link">от 1100₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=chamomile" class="category-card" data-aos="flip-left" data-aos-delay="450">
+                        <div class="category-image" style="background-image: url('/images/chamomile.webp');"></div>
+                        <h3>Ромашки</h3>
+                        <p>Полевая нежность</p>
+                        <span class="category-link">от 990₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=lilies" class="category-card" data-aos="flip-left" data-aos-delay="500">
+                        <div class="category-image" style="background-image: url('/images/lily.webp');"></div>
+                        <h3>Лилии</h3>
+                        <p>Изысканный аромат</p>
+                        <span class="category-link">от 1790₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=orchids" class="category-card" data-aos="flip-left" data-aos-delay="550">
+                        <div class="category-image" style="background-image: url('/images/orchid.webp');"></div>
+                        <h3>Орхидеи</h3>
+                        <p>Экзотическая роскошь</p>
+                        <span class="category-link">от 2890₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=gerberas" class="category-card" data-aos="flip-left" data-aos-delay="600">
+                        <div class="category-image" style="background-image: url('/images/gerbera.webp');"></div>
+                        <h3>Герберы</h3>
+                        <p>Яркие краски</p>
+                        <span class="category-link">от 1290₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=potted" class="category-card" data-aos="flip-left" data-aos-delay="650">
+                        <div class="category-image" style="background-image: url('/images/pot.webp');"></div>
+                        <h3>В горшках</h3>
+                        <p>Цветы, которые живут долго</p>
+                        <span class="category-link">от 690₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=bridal" class="category-card" data-aos="flip-left" data-aos-delay="700">
+                        <div class="category-image" style="background-image: url('/images/bridal.webp');"></div>
+                        <h3>Букеты невесты</h3>
+                        <p>Для самого важного дня</p>
+                        <span class="category-link">от 3500₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=gifts" class="category-card" data-aos="flip-left" data-aos-delay="750">
+                        <div class="category-image" style="background-image: url('/images/gift.webp');"></div>
+                        <h3>Подарки</h3>
+                        <p>Открытки, игрушки, конфеты</p>
+                        <span class="category-link">от 300₽ →</span>
+                    </a>
+                    <a href="/catalog.html?category=author" class="category-card" data-aos="flip-left" data-aos-delay="800">
+                        <div class="category-image" style="background-image: url('/images/author.webp');"></div>
+                        <h3>Авторские</h3>
+                        <p>Эксклюзивные композиции</p>
+                        <span class="category-link">от 3990₽ →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Хиты продаж -->
+        <section class="bestsellers-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Популярные позиции</span>
+                    <h2 class="section-title">Хиты продаж</h2>
+                    <div class="title-divider"></div>
+                </div>
+                <div class="products-grid" id="bestsellersGrid"></div>
+            </div>
+        </section>
+
+        <!-- Новинки -->
+        <section class="new-arrivals-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Свежие поступления</span>
+                    <h2 class="section-title">Новинки</h2>
+                    <div class="title-divider"></div>
+                </div>
+                <div class="products-grid" id="newArrivalsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Блог / полезные статьи -->
+        <section class="blog-preview-section" data-aos="fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Полезное</span>
+                    <h2 class="section-title">Цветочный блог</h2>
+                    <div class="title-divider"></div>
+                </div>
+                <div class="blog-preview-grid">
+                    <article class="blog-preview-card" data-aos="fade-right">
+                        <div class="blog-image" style="background-image: url('/images/bridal-blog.webp');"></div>
+                        <div class="blog-content">
+                            <span class="blog-date"><i class="far fa-calendar"></i> 5 марта 2026</span>
+                            <h3>Как выбрать букет невесты: 5 главных советов</h3>
+                            <p>Подбираем идеальную композицию для свадебной фотосессии и церемонии с учётом стиля платья...</p>
+                            <a href="/blog.html#article1" class="read-more">Читать далее →</a>
+                        </div>
+                    </article>
+                    <article class="blog-preview-card" data-aos="fade-left">
+                        <div class="blog-image" style="background-image: url('/images/care-blog.webp');"></div>
+                        <div class="blog-content">
+                            <span class="blog-date"><i class="far fa-calendar"></i> 20 февраля 2026</span>
+                            <h3>Уход за срезанными цветами: продлеваем жизнь букету</h3>
+                            <p>Простые хитрости, чтобы розы и тюльпаны радовали вас как можно дольше...</p>
+                            <a href="/blog.html#article2" class="read-more">Читать далее →</a>
+                        </div>
+                    </article>
+                    <article class="blog-preview-card" data-aos="fade-up">
+                        <div class="blog-image" style="background-image: url('/images/march8-blog.webp');"></div>
+                        <div class="blog-content">
+                            <span class="blog-date"><i class="far fa-calendar"></i> 8 марта 2026</span>
+                            <h3>Что дарят на 8 марта: тренды сезона</h3>
+                            <p>Обзор самых модных букетов и цветочных композиций к Международному женскому дню...</p>
+                            <a href="/blog.html#article3" class="read-more">Читать далее →</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="blog-all-link">
+                    <a href="/blog.html" class="btn-outline">Все статьи блога <i class="fas fa-long-arrow-alt-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Декоративная секция "Почему выбирают нас" вместо подписки -->
+        <section class="info-section" data-aos="fade-up">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="info-icon"><i class="fas fa-hand-sparkles"></i></div>
+                        <h3>Ручная работа</h3>
+                        <p>Каждый букет собирается вручную нашими флористами с любовью и вниманием к деталям</p>
+                    </div>
+                    <div class="info-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="info-icon"><i class="fas fa-star-of-life"></i></div>
+                        <h3>Гарантия свежести</h3>
+                        <p>Мы гарантируем, что цветы простоят минимум 5 дней при правильном уходе</p>
+                    </div>
+                    <div class="info-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="info-icon"><i class="fas fa-gift"></i></div>
+                        <h3>Индивидуальный подход</h3>
+                        <p>Создадим букет по вашему фото или описанию. Любые пожелания учтём</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- Модальное окно для отзыва -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Оставить отзыв</h3>
+            <form id="reviewForm">
+                <input type="text" id="reviewName" placeholder="Ваше имя" required>
+                <div class="rating-input">
+                    <span>Оценка:</span>
+                    <div class="stars" id="ratingStars">
+                        <i class="far fa-star" data-rate="1"></i><i class="far fa-star" data-rate="2"></i>
+                        <i class="far fa-star" data-rate="3"></i><i class="far fa-star" data-rate="4"></i>
+                        <i class="far fa-star" data-rate="5"></i>
+                    </div>
+                    <input type="hidden" id="reviewRating" value="5">
+                </div>
+                <textarea id="reviewText" rows="4" placeholder="Поделитесь впечатлениями о цветах..." required></textarea>
+                <div class="consent-check">
+                    <label>
+                        <input type="checkbox" id="reviewConsent" required>
+                        Я согласен на <a href="/consent.html" target="_blank">обработку персональных данных</a>
+                    </label>
+                </div>
+                <button type="submit">Отправить на модерацию</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Скрипты -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/js/include.js"></script>
+    <script src="/js/index.js"></script>
+    
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 100 });
+        
+        const heroSlider = new Swiper('.hero-slider', {
+            pagination: { el: '.swiper-pagination', clickable: true },
+            autoplay: { delay: 5000, disableOnInteraction: false },
+            loop: true,
+            effect: 'fade'
+        });
+        
+        const reviewsSlider = new Swiper('.reviews-slider', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            pagination: { el: '.swiper-pagination', clickable: true },
+            navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+            breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+        });
+    </script>
+</body>
+</html>
