@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нежный шёпот | Карточка букета — Глянец</title>
+    <meta name="description" content="Букет из 51 розы кремового оттенка. Авторская упаковка, свежесть гарантируем. Доставка 2-3 часа по Ростову.">
+    <meta property="og:title" content="Нежный шёпот — купить букет роз">
+    <meta property="og:description" content="Изысканный букет для особого момента. 2590 ₽">
+    <meta property="og:image" content="images/rose-bouquet.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+
+    <div id="header-placeholder">загрузка</div>
+    <main>
+        <section class="product-section">
+            <div class="container">
+                <div class="product-layout" data-aos="fade-up">
+                    <!-- Левая колонка: фото -->
+                    <div class="product-gallery">
+                        <div class="main-image" id="mainImage">
+                            <img src="images/box.webp" alt="Букет Нежный шёпот">
+                        </div>
+                        <div class="thumbnail-list">
+                            <img src="images/box.webp" alt="Вид сбоку" class="thumbnail active">
+                            <img src="images/flowers.webp" alt="Крупный план" class="thumbnail">
+                            <img src="images/prazdnik.webp" alt="Упаковка" class="thumbnail">
+                        </div>
+                    </div>
+
+                    <!-- Правая колонка: информация о товаре -->
+                    <div class="product-info">
+                        <h1 class="product-title">Нежный шёпот</h1>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>4.8 • 24 отзыва</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">2 590 ₽</span>
+                            <span class="old-price">3 290 ₽</span>
+                            <span class="discount-badge">−21%</span>
+                        </div>
+                        <div class="stock-status">
+                            <i class="fas fa-check-circle"></i> В наличии (12 шт.)
+                            <span class="low-stock-warning">⚡ Осталось меньше 5 штук — спешите!</span>
+                        </div>
+                        <div class="product-description">
+                            <h3>Описание букета</h3>
+                            <p>Изысканная композиция из 51 розы кремового оттенка «Элеганс». Цветы высшего сорта, длина стебля 60 см. Букет собран флористами вручную, упакован в крафтовую бумагу с фиолетовой лентой (глянцевый акцент). Размер: высота 50 см, ширина 35 см.</p>
+                            <ul class="features-list">
+                                <li><i class="fas fa-leaf"></i> Свежесть — срезка в день сборки</li>
+                                <li><i class="fas fa-truck"></i> Доставка за 2–3 часа</li>
+                                <li><i class="fas fa-gift"></i> Открытка с пожеланием в подарок</li>
+                            </ul>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button id="qtyMinus">−</button>
+                                <span id="productQty">1</span>
+                                <button id="qtyPlus">+</button>
+                            </div>
+                            <button id="addToCartBtn" class="btn-add-to-cart"><i class="fas fa-shopping-bag"></i> В корзину</button>
+                            <button id="addToFavBtn" class="btn-favorite"><i class="far fa-heart"></i> В избранное</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Блок "С этим букетом покупают" (рекомендации) -->
+                <div class="recommendations-section" data-aos="fade-up">
+                    <h3>С этим букетом покупают <i class="fas fa-heart" style="color: #c2185b;"></i></h3>
+                    <div class="recommendations-grid" id="recommendationsGrid">
+                        <!-- Товары-рекомендации загружаются через JS -->
+                    </div>
+                </div>
+
+                <!-- Блок отзывов (с модерацией) -->
+                <div class="reviews-section" data-aos="fade-up">
+                    <h3>Отзывы покупателей</h3>
+                    <div class="reviews-list" id="reviewsList"></div>
+                    <button id="showReviewFormBtn" class="btn-secondary">Оставить отзыв</button>
+                    <div id="reviewFormContainer" style="display: none;">
+                        <form id="reviewForm">
+                            <input type="text" id="reviewName" placeholder="Ваше имя" required>
+                            <div class="rating-input"><span>Оценка: </span><div class="stars" id="reviewStars"><i data-star="1">☆</i><i data-star="2">☆</i><i data-star="3">☆</i><i data-star="4">☆</i><i data-star="5">☆</i></div><input type="hidden" id="reviewRating" value="5"></div>
+                            <textarea id="reviewText" rows="3" placeholder="Поделитесь впечатлениями..." required></textarea>
+                            <button type="submit">Отправить (после модерации)</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Календарь популярности (по месяцам) -->
+                <div class="popularity-calendar" data-aos="fade-up">
+                    <h3>Популярность букета по месяцам</h3>
+                    <div class="calendar-bars" id="calendarBars">
+                        <!-- статистика заказов -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder">загрузка</div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/product.js"></script>
+    <script src="js/include.js"></script>  
+    <script>AOS.init({ duration: 800, once: true });</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Каталог цветов | Глянец — авторские букеты</title>
+    <meta name="description" content="Умный каталог с нешаблонными фильтрами. Розы, тюльпаны, пионы, ромашки, лилии, орхидеи, герберы, цветы в горшках. Доставка цветов за 2 часа.">
+    <meta property="og:title" content="Каталог | Глянец">
+    <meta property="og:description" content="Более 50 авторских композиций. Фильтры в удобной выезжающей панели.">
+    <meta property="og:image" content="/images/logo.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/catalog.css">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="catalog-section">
+            <div class="container">
+                <div class="catalog-header" data-aos="fade-up">
+                    <h1 class="catalog-title">Наши букеты</h1>
+                    <p class="catalog-subtitle">Свежие цветы, авторские композиции и подарки</p>
+                    <div class="title-divider"></div>
+                </div>
+
+                <!-- панель фильтров -->
+                <div class="filter-bar" data-aos="fade-up">
+                    <div class="filter-trigger">
+                        <button id="openFilterDrawer" class="filter-drawer-btn">
+                            <i class="fas fa-sliders-h"></i> Фильтры
+                            <span class="filter-active-count" id="filterActiveCount">0</span>
+                        </button>
+                    </div>
+                    <div class="active-filters" id="activeFilters"></div>
+                    <div class="sorting-compact">
+                        <span>Сортировка:</span>
+                        <select id="sortSelect">
+                            <option value="name-asc">По названию (А-Я)</option>
+                            <option value="name-desc">По названию (Я-А)</option>
+                            <option value="price-asc">Сначала дешёвые</option>
+                            <option value="price-desc">Сначала дорогие</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Выезжающий дровер (фильтры) с расширенными категориями -->
+                <div id="filterDrawer" class="filter-drawer">
+                    <div class="drawer-overlay" id="drawerOverlay"></div>
+                    <div class="drawer-content">
+                        <div class="drawer-header">
+                            <h3><i class="fas fa-sliders-h"></i> Настроить подборку</h3>
+                            <button id="closeDrawer"><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="drawer-body">
+                            <div class="filter-section">
+                                <h4>Категории</h4>
+                                <div class="chip-group" id="categoryChips">
+                                    <span data-cat="roses">Розы</span>
+                                    <span data-cat="tulips">Тюльпаны</span>
+                                    <span data-cat="peonies">Пионы</span>
+                                    <span data-cat="chrysanthemums">Хризантемы</span>
+                                    <span data-cat="chamomile">Ромашки</span>
+                                    <span data-cat="lilies"> Лилии</span>
+                                    <span data-cat="orchids">Орхидеи</span>
+                                    <span data-cat="gerberas">Герберы</span>
+                                    <span data-cat="potted">В горшках</span>
+                                    <span data-cat="bridal">Букеты невесты</span>
+                                    <span data-cat="gifts">Подарки</span>
+                                    <span data-cat="author">Авторские</span>
+                                </div>
+                            </div>
+                            <div class="filter-section">
+                                <h4>Цена, ₽</h4>
+                                <div class="price-range-drawer">
+                                    <input type="number" id="minPriceDrawer" placeholder="от" step="100">
+                                    <span>—</span>
+                                    <input type="number" id="maxPriceDrawer" placeholder="до" step="100">
+                                </div>
+                                <div id="priceSliderDrawer" class="price-slider-drawer"></div>
+                            </div>
+                            <div class="filter-section">
+                                <h4>Особенности</h4>
+                                <div class="checkbox-group-drawer">
+                                    <label><input type="checkbox" id="filterHitsDrawer"> Хиты продаж</label>
+                                    <label><input type="checkbox" id="filterNewDrawer"> Новинки</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="drawer-footer">
+                            <button id="resetFiltersDrawer" class="btn-outline">Сбросить всё</button>
+                            <button id="applyFiltersDrawer" class="btn-primary">Применить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Результаты и сетка товаров -->
+                <div class="catalog-results">
+                    <div class="results-count" id="resultsCount">Загружаем букеты...</div>
+                    <div class="products-grid" id="catalogProductsGrid"></div>
+                    <div class="pagination" id="pagination"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nouislider@15.6.0/dist/nouislider.min.js"></script>
+    <script src="/js/include.js"></script>
+    <script src="/js/catalog.js"></script>
+    <script>AOS.init({ duration: 800, once: true });</script>
+
+    <!-- Модальное окно быстрого просмотра товара -->
+    <div id="quickViewModal" class="quick-modal">
+        <div class="quick-modal__overlay"></div>
+        <div class="quick-modal__container">
+            <button class="quick-modal__close">&times;</button>
+            <div class="quick-modal__content" id="quickModalContent"></div>
+        </div>
+    </div>
+</body>
+</html>
