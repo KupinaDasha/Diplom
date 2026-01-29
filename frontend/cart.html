@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина | Глянец — интернет-магазин цветов</title>
+    <meta name="description" content="Корзина заказа. Редактируйте количество, удаляйте товары и оформляйте заказ в пару кликов.">
+    <meta property="og:title" content="Корзина | Глянец">
+    <meta property="og:description" content="Ваши выбранные букеты и подарки">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+
+
+    <main>
+        <div id="header-placeholder">загрузка</div>
+        <section class="cart-section">
+            <div class="container">
+                <div class="cart-header" data-aos="fade-up">
+                    <h1 class="cart-title">Корзина</h1>
+                    <div class="title-divider"></div>
+                </div>
+
+                <div class="cart-layout">
+                    <!-- Основная таблица товаров -->
+                    <div class="cart-items" id="cartItemsContainer">
+                        <!-- Динамическая загрузка товаров корзины -->
+                    </div>
+
+                    <!-- Блок итогов -->
+                    <div class="cart-summary" id="cartSummary">
+                        <!-- Динамическая сумма + кнопка оформления -->
+                    </div>
+                </div>
+
+                <!-- Пустая корзина (изначально скрыта) -->
+                <div class="empty-cart" id="emptyCart" style="display: none;">
+                    <i class="fas fa-shopping-bag"></i>
+                    <h3>Ваша корзина пуста</h3>
+                    <p>Но это легко исправить! Выберите букеты, которые подарят радость.</p>
+                    <a href="catalog.html" class="btn-primary">Перейти в каталог </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="footer-placeholder">загрузка</div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/include.js"></script>
+    <script>AOS.init({ duration: 800, once: true });</script>
+</body>
+</html>

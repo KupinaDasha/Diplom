@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа | Глянец</title>
+    <meta name="description" content="Заполните форму, выберите дату и интервал доставки">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/order.css">
+    <link rel="icon" href="/images/favicon.ico">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="order-section">
+            <div class="container">
+                <h1 class="order-title">Оформление заказа</h1>
+                
+                <div class="order-layout">
+                    <!-- Форма -->
+                    <div class="order-form">
+                        <div class="form-card">
+                            <h3><i class="fas fa-user"></i> Контактные данные</h3>
+                            <input type="text" id="name" placeholder="Имя *" class="full">
+                            <div class="form-row">
+                                <input type="tel" id="phone" placeholder="Телефон *">
+                                <input type="email" id="email" placeholder="Email *">
+                            </div>
+                            <input type="text" id="address" placeholder="Адрес доставки *" class="full">
+                            <div class="form-row">
+                                <input type="date" id="deliveryDate">
+                                <select id="deliveryInterval">
+                                    <option value="10:00-14:00">с 10:00 до 14:00</option>
+                                    <option value="14:00-18:00">с 14:00 до 18:00</option>
+                                </select>
+                            </div>
+                            <textarea id="comment" rows="3" placeholder="Комментарий к заказу"></textarea>
+                            
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="consentCheckbox" required>
+                                <span>Я принимаю условия <a href="/offer.html" target="_blank">оферты</a> и даю согласие на <a href="/consent.html" target="_blank">обработку данных</a></span>
+                            </label>
+                            
+                            <button id="submitOrderBtn" class="submit-order-btn">Перейти к оплате <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    
+                    <!-- Итоги заказа -->
+                    <div class="order-summary">
+                        <div class="summary-card">
+                            <h3><i class="fas fa-shopping-bag"></i> Ваш заказ</h3>
+                            <div id="orderItemsList" class="order-items-list"></div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-row"><span>Товары (шт.)</span><span id="itemsCountSpan">0</span></div>
+                            <div class="summary-row"><span>Сумма товаров</span><span id="subtotalSpan">0 ₽</span></div>
+                            <div class="summary-row"><span>Доставка</span><span id="deliveryCostSpan">300 ₽</span></div>
+                            <div class="summary-row total"><span>Итого к оплате</span><span id="totalSpan">0 ₽</span></div>
+                            <div class="delivery-info"><i class="fas fa-truck"></i> Бесплатно от 2000 ₽</div>
+                            <div class="payment-methods">
+                                <i class="fab fa-cc-visa"></i>
+                                <i class="fab fa-cc-mastercard"></i>
+                                <i class="fab fa-cc-mir"></i>
+                                <span>СБП</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="/js/include.js"></script>
+    <script src="/js/order.js"></script>
+</body>
+</html>
