@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Доставка и оплата | Глянец</title>
+    <meta name="description" content="Условия доставки цветов по Ростову-на-Дону, стоимость, способы оплаты. Бесплатно от 2000₽.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <style>
+        .delivery-hero { background: linear-gradient(135deg, #faf5ff 0%, #ffffff 100%); padding: 60px 0; text-align: center; }
+        .delivery-hero h1 { font-size: 48px; font-family: 'Playfair Display', serif; }
+        .title-divider { width: 80px; height: 3px; background: linear-gradient(90deg, #9b4d96, #c2185b); margin: 20px auto; }
+        .delivery-grid { display: flex; gap: 50px; flex-wrap: wrap; padding: 60px 0; }
+        .delivery-card { flex: 1; background: white; border-radius: 32px; padding: 32px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); transition: 0.3s; }
+        .delivery-card:hover { transform: translateY(-5px); box-shadow: 0 20px 35px rgba(155,77,150,0.12); }
+        .delivery-card i { font-size: 30px; color: #9b4d96; margin-bottom: 20px; }
+        .delivery-card h2 { font-size: 24px; margin-bottom: 16px; }
+        .price-badge { background: #f3e5f5; display: inline-block; padding: 8px 20px; border-radius: 40px; margin: 16px 0; font-weight: 700; color: #9b4d96; }
+        .zone-list { list-style: none; padding: 0; }
+        .zone-list li { padding: 8px 0; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; }
+        .info-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .info-table td { padding: 12px; border-bottom: 1px solid #eee; }
+        .info-table td:first-child { font-weight: 600; width: 40%; }
+        @media (max-width: 768px) { .delivery-hero h1 { font-size: 32px; } .delivery-grid { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <div id="header-placeholder">загрузка</div>
+    <main>
+        <section class="delivery-hero" data-aos="fade-up"><h1>Доставка и оплата</h1><div class="title-divider"></div><p>Свежие цветы с доставкой по Ростову-на-Дону за 2–3 часа</p></section>
+        <div class="container">
+            <div class="delivery-grid" data-aos="fade-up">
+                <div class="delivery-card"><i class="fas fa-truck-fast"></i><h2>Курьерская доставка</h2><p>Доставка по Ростову-на-Дону и в пригород (до 15 км от города)</p><div class="price-badge">300 ₽</div><p class="free-delivery">Бесплатно при заказе от 2 000 ₽</p><ul class="zone-list"><li><span>В пределах ТТК</span><span>300 ₽</span></li><li><span>От ТТК до МКАД</span><span>400 ₽</span></li><li><span>Пригород (до 15 км)</span><span>500 ₽</span></li></ul></div>
+                <div class="delivery-card"><i class="fas fa-store"></i><h2>Самовывоз</h2><p>Вы можете забрать заказ бесплатно из нашего магазина</p><div class="price-badge">Бесплатно</div><p><i class="fas fa-map-marker-alt"></i> г. Ростов-на-Дону, ул. Большая Садовая, 123</p><p><i class="far fa-clock"></i> Ежедневно с 9:00 до 21:00</p></div>
+                <div class="delivery-card"><i class="fas fa-credit-card"></i><h2>Способы оплаты</h2><table class="info-table"><tr><td>Наличными курьеру</td><td>При получении заказа</td></tr><tr><td>Банковской картой</td><td>Перевод на карту Сбербанка</td></tr><tr><td>Онлайн-оплата</td><td>СПБ ЮКасса</td></tr></table></div>
+            </div>
+            <div class="delivery-card" style="margin-bottom: 60px;" data-aos="fade-up"><i class="fas fa-clock"></i><h2>Интервалы доставки</h2><p>Вы можете выбрать удобное время получения заказа при оформлении:</p><div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px;"><span style="background:#f3e5f5; padding:10px 20px; border-radius:40px;">с 10:00 до 14:00</span><span style="background:#f3e5f5; padding:10px 20px; border-radius:40px;">с 14:00 до 18:00</span></div><p style="margin-top: 20px;"><i class="fas fa-info-circle"></i> Срочная доставка за 2 часа — уточняйте у оператора</p></div>
+        </div>
+    </main>
+    <div id="footer-placeholder">загрузка</div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/include.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>
