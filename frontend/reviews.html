@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Отзывы | Глянец — что говорят наши клиенты</title>
+    <meta name="description" content="Реальные отзывы покупателей о букетах и качестве работы. Оставьте свой отзыв с фото — после модерации он появится на сайте.">
+    <meta property="og:title" content="Отзывы | Глянец">
+    <meta property="og:description" content="Что говорят о нас клиенты">
+    <meta property="og:image" content="images/logo.webp">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/reviews.css">
+</head>
+<body>
+
+    <div id="header-placeholder">загрузка</div>
+    <main>
+        <section class="reviews-hero" data-aos="fade-up">
+            <div class="container">
+                <h1>Отзывы наших клиентов</h1>
+                <div class="title-divider"></div>
+                <p>Более 2000 довольных покупателей. Присоединяйтесь!</p>
+            </div>
+        </section>
+
+        <div class="reviews-layout container" data-aos="fade-up">
+            <!-- Левая колонка: статистика и форма -->
+            <aside class="reviews-sidebar">
+                <div class="rating-stats-card" id="ratingStats"></div>
+                <div class="add-review-card">
+                    <h3><i class="fas fa-pen-alt"></i> Оставить отзыв</h3>
+                    <form id="reviewForm" enctype="multipart/form-data">
+                        <div class="form-group">
+                            <input type="text" id="authorName" placeholder="Ваше имя *" required>
+                        </div>
+                        <div class="form-group rating-input">
+                            <span>Оценка: </span>
+                            <div class="stars" id="ratingStars">
+                                <i data-rate="1">☆</i><i data-rate="2">☆</i><i data-rate="3">☆</i><i data-rate="4">☆</i><i data-rate="5">☆</i>
+                            </div>
+                            <input type="hidden" id="ratingValue" value="5">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="reviewText" rows="4" placeholder="Ваш отзыв *" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="file-label">
+                                <i class="fas fa-camera"></i> Прикрепить фото (до 5 МБ)
+                                <input type="file" id="reviewPhoto" accept="image/*">
+                            </label>
+                            <span class="file-name" id="fileName">Файл не выбран</span>
+                        </div>
+                        <div class="form-group checkbox">
+                            <label>
+                                <input type="checkbox" id="consentCheckbox" required>
+                                Я даю согласие на <a href="consent.html" target="_blank">обработку персональных данных</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn-submit">Отправить на модерацию</button>
+                    </form>
+                    <p class="moderation-note"><i class="fas fa-shield-alt"></i> Все отзывы проходят модерацию перед публикацией</p>
+                </div>
+            </aside>
+
+            <!-- Правая колонка: список отзывов -->
+            <div class="reviews-list-container">
+                <div class="reviews-filter">
+                    <span>Показать:</span>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">Все</button>
+                        <button class="filter-btn" data-filter="5">5 ★</button>
+                        <button class="filter-btn" data-filter="4">4 ★</button>
+                        <button class="filter-btn" data-filter="3">3 ★</button>
+                        <button class="filter-btn" data-filter="2">2 ★</button>
+                        <button class="filter-btn" data-filter="1">1 ★</button>
+                    </div>
+                </div>
+                <div id="reviewsList" class="reviews-list">
+                    <div class="loading">Загрузка отзывов...</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder">загрузка</div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/include.js"></script>    
+    <script src="js/common.js"></script>
+    <script src="js/reviews.js"></script>
+    <script>AOS.init({ duration: 800, once: true });</script>
+</body>
+</html>
