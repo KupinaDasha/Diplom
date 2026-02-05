@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель | Глянец</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+    <div class="admin">
+        <!-- Боковое меню -->
+        <aside class="admin__sidebar" id="adminSidebar">
+            <div class="admin__logo">
+                <img src="/images/logo.webp" alt="Глянец" class="admin__logo-img">
+                <span class="admin__logo-text">ГЛЯНЕЦ</span>
+                <span class="admin__logo-badge">ADMIN</span>
+            </div>
+            
+            <nav class="admin__nav">
+                <a href="#" class="admin__nav-link" data-tab="products">
+                    <i class="fas fa-flower"></i> Товары
+                </a>
+                <a href="#" class="admin__nav-link" data-tab="orders">
+                    <i class="fas fa-shopping-cart"></i> Заказы
+                </a>
+                <a href="#" class="admin__nav-link" data-tab="reviews">
+                    <i class="fas fa-star"></i> Отзывы
+                </a>
+                <a href="#" class="admin__nav-link" data-tab="recommendations">
+                    <i class="fas fa-thumbs-up"></i> Рекомендации
+                </a>
+                <a href="#" class="admin__nav-link" data-tab="stats">
+                    <i class="fas fa-chart-line"></i> Статистика
+                </a>
+            </nav>
+            
+            <div class="admin__logout">
+                <a href="#" id="logoutBtn" class="admin__logout-link">
+                    <i class="fas fa-sign-out-alt"></i> Выйти
+                </a>
+            </div>
+        </aside>
+        
+        <!-- Основной контент -->
+        <main class="admin__content">
+            <div class="admin__header">
+                <button class="admin__menu-toggle" id="menuToggle" aria-label="Меню">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 class="admin__title" id="pageTitle">Управление товарами</h1>
+            </div>
+            
+            <!-- Вкладка: Товары -->
+            <div id="productsTab" class="admin__tab active">
+                <div class="admin__card">
+                    <div class="admin__card-header">
+                        <h2><i class="fas fa-plus-circle"></i> Добавить товар</h2>
+                    </div>
+                    <form id="addProductForm" class="admin__form">
+                        <div class="admin__form-row">
+                            <div class="admin__form-group">
+                                <label>Название товара *</label>
+                                <input type="text" id="prodName" placeholder="Например: Нежный шёпот" required>
+                            </div>
+                            <div class="admin__form-group">
+                                <label>Цена *</label>
+                                <input type="number" id="prodPrice" placeholder="2590" required>
+                            </div>
+                        </div>
+                        <div class="admin__form-row">
+                            <div class="admin__form-group">
+                                <label>Изображение (URL)</label>
+                                <input type="text" id="prodImage" placeholder="/images/rose.webp">
+                            </div>
+                            <div class="admin__form-group">
+                                <label>Категория</label>
+                                <select id="prodCategory">
+                                    <option value="roses">Розы</option>
+                                    <option value="tulips">Тюльпаны</option>
+                                    <option value="peonies">Пионы</option>
+                                    <option value="chrysanthemums">Хризантемы</option>
+                                    <option value="chamomile">Ромашки</option>
+                                    <option value="lilies">Лилии</option>
+                                    <option value="orchids">Орхидеи</option>
+                                    <option value="gerberas">Герберы</option>
+                                    <option value="potted">В горшках</option>
+                                    <option value="bridal">Букеты невесты</option>
+                                    <option value="gifts">Подарки</option>
+                                    <option value="author">Авторские</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="admin__form-group">
+                            <label>Описание</label>
+                            <textarea id="prodDesc" rows="3" placeholder="Описание букета..."></textarea>
+                        </div>
+                        <div class="admin__form-row">
+                            <div class="admin__form-group">
+                                <label>Количество на складе</label>
+                                <input type="number" id="prodStock" placeholder="0" value="10">
+                            </div>
+                            <div class="admin__form-group admin__form-group--checkbox">
+                                <label class="checkbox">
+                                    <input type="checkbox" id="prodIsHit"> <span>Хит продаж</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" id="prodIsNew"> <span>Новинка</span>
+                                </label>
+                            </div>
+                        </div>
+                        <button type="submit" class="admin__btn admin__btn--primary">Добавить товар</button>
+                    </form>
+                </div>
+                
+                <div class="admin__card">
+                    <div class="admin__card-header">
+                        <h2><i class="fas fa-list"></i> Список товаров</h2>
+                    </div>
+                    <div class="admin__table-wrapper">
+                        <table class="admin__table">
+                            <thead>
+                                <tr><th>ID</th><th>Фото</th><th>Название</th><th>Цена</th><th>Категория</th><th>Остаток</th><th>Хит</th><th>Новинка</th><th>Действия</th></tr>
+                            </thead>
+                            <tbody id="productsList"></tbody>
+                        </table>
+                    </div>
+                    <div class="admin__pagination" id="productsPagination"></div>
+                </div>
+            </div>
+            
+            <!-- Вкладка: Заказы -->
+            <div id="ordersTab" class="admin__tab">
+                <div class="admin__card">
+                    <div class="admin__card-header">
+                        <h2><i class="fas fa-truck"></i> Все заказы</h2>
+                    </div>
+                    <div class="admin__table-wrapper">
+                        <table class="admin__table">
+                            <thead>
+                                <tr><th>ID</th><th>Имя</th><th>Телефон</th><th>Адрес</th><th>Сумма</th><th>Дата</th><th>Статус</th><th>Действия</th></tr>
+                            </thead>
+                            <tbody id="ordersList"></tbody>
+                        </table>
+                    </div>
+                    <div class="admin__pagination" id="ordersPagination"></div>
+                </div>
+            </div>
+            
+            <!-- Вкладка: Отзывы -->
+            <div id="reviewsTab" class="admin__tab">
+                <div class="admin__card">
+                    <div class="admin__card-header">
+                        <h2><i class="fas fa-comment-dots"></i> Модерация отзывов</h2>
+                    </div>
+                    <div class="admin__table-wrapper">
+                        <table class="admin__table">
+                            <thead>
+                                <tr><th>ID</th><th>Автор</th><th>Оценка</th><th>Отзыв</th><th>Фото</th><th>Дата</th><th>Статус</th><th>Действия</th></tr>
+                            </thead>
+                            <tbody id="reviewsList"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Вкладка: Рекомендации -->
+            <div id="recommendationsTab" class="admin__tab">
+                <div class="admin__card">
+                    <div class="admin__card-header">
+                        <h2><i class="fas fa-link"></i> Настройка блока «С этим букетом покупают»</h2>
+                    </div>
+                    <div class="admin__form">
+                        <div class="admin__form-group">
+                            <label>Выберите товар</label>
+                            <select id="recProductSelect" class="admin__select">
+                                <option value="">— Выберите товар —</option>
+                            </select>
+                        </div>
+                        <div class="admin__form-group">
+                            <label>Рекомендуемые товары (ID через запятую)</label>
+                            <input type="text" id="recIds" placeholder="Например: 2,5,7,12">
+                            <small>Введите ID товаров, которые будут рекомендоваться к выбранному букету</small>
+                        </div>
+                        <button id="saveRecBtn" class="admin__btn admin__btn--primary">Сохранить рекомендации</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Вкладка: Статистика -->
+            <div id="statsTab" class="admin__tab">
+                <div class="admin__card">
+                    <div class="admin__card-header">
+                        <h2><i class="fas fa-chart-simple"></i> Статистика заказов по месяцам</h2>
+                    </div>
+                    <div class="admin__stats" id="statsContainer"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Модальное окно для быстрого подтверждения -->
+    <div id="confirmModal" class="modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Подтверждение</h3>
+                <button class="modal__close">&times;</button>
+            </div>
+            <div class="modal__body" id="confirmMessage">Вы уверены?</div>
+            <div class="modal__footer">
+                <button id="confirmCancel" class="modal__btn modal__btn--secondary">Отмена</button>
+                <button id="confirmOk" class="modal__btn modal__btn--danger">Удалить</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/js/admin.js"></script>
+    <script>AOS.init({ duration: 400, once: true });</script>
+</body>
+</html>
