@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Политика конфиденциальности — Глянец</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/general.css">
+    <style>
+        .politic-container { max-width: 900px; margin: 60px auto; }
+        .politic-container h1 { font-size: 42px; margin-bottom: 30px; text-align: center; }
+        .politic-container h2 { font-size: 24px; margin: 30px 0 15px; color: #D47292; }
+        .politic-container p { margin-bottom: 16px; line-height: 1.7; color: #5C3A2A; }
+        .politic-date { margin-top: 40px; padding-top: 20px; border-top: 1px solid #F0E0E5; text-align: center; color: #999; }
+    </style>
+</head>
+<body>
+    <div id="header-placeholder">загрузка</div>
+    <div class="container politic-container">
+        <h1>Политика конфиденциальности</h1>
+        <p>Настоящая Политика конфиденциальности персональных данных (далее — Политика конфиденциальности) действует в отношении всей информации, которую интернет-магазин «Глянец» может получить о Пользователе во время использования сайта.</p>
+        
+        <h2>1. Определение терминов</h2>
+        <p>1.1. В настоящей Политике конфиденциальности используются следующие термины...</p>
+        
+        <h2>2. Цели обработки персональных данных</h2>
+        <p>2.1. Обработка персональных данных Пользователя осуществляется в целях оформления заказов, доставки товаров и консультирования.</p>
+        
+        <h2>3. Условия обработки персональных данных</h2>
+        <p>3.1. Обработка персональных данных осуществляется с согласия Пользователя.</p>
+        
+        <h2>4. Сроки обработки персональных данных</h2>
+        <p>4.1. Персональные данные хранятся не дольше, чем этого требуют цели их обработки.</p>
+        
+        <h2>5. Контактная информация</h2>
+        <p>По вопросам, связанным с Политикой конфиденциальности, Пользователь может обратиться по адресу: info@glianets.ru</p>
+        
+        <div class="politic-date">Последнее обновление: 1 мая 2025 г.</div>
+    </div>
+    <div id="footer-placeholder">загрузка</div>
+    <script>
+        fetch('components/header.html').then(r=>r.text()).then(d=>document.getElementById('header').innerHTML=d);
+        fetch('components/footer.html').then(r=>r.text()).then(d=>document.getElementById('footer').innerHTML=d);
+    </script>
+    <script src="js/include.js"></script>
+</body>
+</html>
