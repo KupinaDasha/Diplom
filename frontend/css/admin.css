@@ -1,0 +1,492 @@
+/* admin.css — стили админ-панели */
+
+:root {
+    --primary: #9b4d96;
+    --primary-dark: #7b2f77;
+    --primary-light: #d4b8d1;
+    --danger: #c2185b;
+    --danger-dark: #8b0e3d;
+    --success: #4caf50;
+    --warning: #ff9800;
+    --gray-50: #faf9fc;
+    --gray-100: #f0eef3;
+    --gray-200: #e0d4e8;
+    --gray-300: #c0b8cc;
+    --gray-700: #4a4458;
+    --gray-900: #1a1a2e;
+    --sidebar-width: 280px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--gray-50);
+    overflow-x: hidden;
+}
+
+/* ===== ЛЕЙАУТ ===== */
+.admin {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ===== САЙДБАР ===== */
+.admin__sidebar {
+    width: var(--sidebar-width);
+    background: linear-gradient(180deg, var(--gray-900) 0%, #16213e 100%);
+    color: white;
+    position: fixed;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+    z-index: 100;
+    box-shadow: 2px 0 20px rgba(0,0,0,0.1);
+}
+
+.admin__logo {
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 20px;
+}
+
+.admin__logo-img {
+    width: 60px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.admin__logo-text {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.admin__logo-badge {
+    display: inline-block;
+    background: var(--primary);
+    font-size: 10px;
+    padding: 2px 10px;
+    border-radius: 20px;
+    margin-top: 8px;
+}
+
+.admin__nav {
+    flex: 1;
+    padding: 0 15px;
+}
+
+.admin__nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.admin__nav-link i { width: 22px; font-size: 18px; }
+
+.admin__nav-link:hover, .admin__nav-link.active {
+    background: rgba(155,77,150,0.3);
+    color: white;
+}
+
+.admin__logout {
+    padding: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: auto;
+}
+
+.admin__logout-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.admin__logout-link:hover {
+    background: rgba(218,112,214,0.2);
+    color: white;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+.admin__content {
+    margin-left: var(--sidebar-width);
+    flex: 1;
+    padding: 20px 30px;
+}
+
+.admin__header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.admin__menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--gray-900);
+}
+
+.admin__title {
+    font-size: 28px;
+    font-family: 'Playfair Display', serif;
+    color: var(--gray-900);
+}
+
+/* ===== КАРТОЧКИ ===== */
+.admin__card {
+    background: white;
+    border-radius: 24px;
+    padding: 24px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border: 1px solid var(--gray-200);
+}
+
+.admin__card-header {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--gray-200);
+}
+
+.admin__card-header h2 {
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ===== ФОРМЫ ===== */
+.admin__form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.admin__form-group {
+    margin-bottom: 20px;
+}
+
+.admin__form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--gray-700);
+}
+
+.admin__form-group input, 
+.admin__form-group select, 
+.admin__form-group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--gray-200);
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.admin__form-group input:focus, 
+.admin__form-group select:focus, 
+.admin__form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(155,77,150,0.1);
+}
+
+.admin__form-group--checkbox {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.checkbox input {
+    width: auto;
+    margin: 0;
+}
+
+.admin__select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--gray-200);
+    border-radius: 12px;
+}
+
+/* ===== КНОПКИ ===== */
+.admin__btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 40px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin__btn--primary {
+    background: linear-gradient(135deg, var(--primary), var(--danger));
+    color: white;
+}
+
+.admin__btn--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(155,77,150,0.3);
+}
+
+.admin__btn--edit {
+    background: var(--primary);
+    color: white;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.admin__btn--delete {
+    background: var(--danger);
+    color: white;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.admin__btn--publish {
+    background: var(--success);
+    color: white;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.admin__btn--reject {
+    background: var(--warning);
+    color: white;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+/* ===== ТАБЛИЦЫ ===== */
+.admin__table-wrapper {
+    overflow-x: auto;
+}
+
+.admin__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin__table th {
+    text-align: left;
+    padding: 12px;
+    background: var(--gray-100);
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--gray-700);
+}
+
+.admin__table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--gray-200);
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.admin__table td img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ===== СТАТУСЫ ЗАКАЗОВ ===== */
+.status-select {
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1px solid var(--gray-200);
+    font-size: 12px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-pending { background: #fff3e0; color: #ff9800; }
+.status-published { background: #e8f5e9; color: #4caf50; }
+.status-rejected { background: #ffebee; color: #c2185b; }
+
+/* ===== СТАТИСТИКА ===== */
+.admin__stats {
+    padding: 20px;
+}
+
+.stats__chart-container {
+    max-width: 100%;
+    height: 400px;
+}
+
+/* ===== ПАГИНАЦИЯ ===== */
+.admin__pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.admin__pagination button {
+    background: white;
+    border: 1px solid var(--gray-200);
+    padding: 8px 14px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.admin__pagination button.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* ===== МОДАЛЬНОЕ ОКНО ===== */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.active { display: flex; }
+
+.modal__content {
+    background: white;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 400px;
+    animation: modalIn 0.3s ease;
+}
+
+@keyframes modalIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.modal__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.modal__close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #999;
+}
+
+.modal__body { padding: 24px; }
+.modal__footer {
+    padding: 16px 24px;
+    border-top: 1px solid var(--gray-200);
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.modal__btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+.modal__btn--secondary {
+    background: var(--gray-200);
+    color: var(--gray-700);
+}
+
+.modal__btn--danger {
+    background: var(--danger);
+    color: white;
+}
+
+/* ===== ТАБЫ ===== */
+.admin__tab { display: none; }
+.admin__tab.active { display: block; }
+
+/* ===== ТОСТ УВЕДОМЛЕНИЯ ===== */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 12px 24px;
+    border-radius: 40px;
+    color: white;
+    z-index: 3000;
+    animation: slideIn 0.3s ease;
+}
+
+.toast--success { background: #4caf50; }
+.toast--error { background: #c2185b; }
+.toast--info { background: #2196f3; }
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* ===== АДАПТИВ ===== */
+@media (max-width: 992px) {
+    .admin__sidebar {
+        transform: translateX(-100%);
+    }
+    .admin__sidebar.open {
+        transform: translateX(0);
+    }
+    .admin__content {
+        margin-left: 0;
+    }
+    .admin__menu-toggle {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin__content { padding: 15px; }
+    .admin__title { font-size: 22px; }
+    .admin__form-row { grid-template-columns: 1fr; }
+    .admin__card { padding: 18px; }
+}

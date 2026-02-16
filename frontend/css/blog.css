@@ -1,0 +1,308 @@
+
+/* Герой-секция блога */
+.blog-hero {
+    background: linear-gradient(135deg, #faf5ff 0%, #ffffff 100%);
+    padding: 60px 0 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.blog-hero::before {
+    content: '✿';
+    position: absolute;
+    font-size: 200px;
+    color: rgba(155,77,150,0.03);
+    bottom: -50px;
+    right: -50px;
+    transform: rotate(-15deg);
+    pointer-events: none;
+}
+
+.blog-hero::after {
+    content: '🌸';
+    position: absolute;
+    font-size: 150px;
+    color: rgba(155,77,150,0.03);
+    top: -30px;
+    left: -40px;
+    transform: rotate(10deg);
+    pointer-events: none;
+}
+
+.blog-hero h1 {
+    font-size: 52px;
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient(135deg, #2d2d2d, #9b4d96);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 16px;
+}
+
+.blog-hero .subtitle {
+    color: #777;
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.title-divider {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #9b4d96, #c2185b);
+    margin: 20px auto 0;
+    border-radius: 3px;
+}
+
+/* ===== НАВИГАЦИЯ ПО СТАТЬЯМ (ОГЛАВЛЕНИЕ) ===== */
+.articles-nav {
+    background: white;
+    padding: 30px 0;
+    position: sticky;
+    top: 80px;
+    z-index: 100;
+    border-bottom: 1px solid #f0e6f0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+}
+
+.nav-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.nav-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.nav-title span {
+    background: #f3e5f5;
+    padding: 6px 20px;
+    border-radius: 40px;
+    font-size: 14px;
+    color: #9b4d96;
+    font-weight: 500;
+}
+
+.articles-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.article-link {
+    background: linear-gradient(135deg, #ffffff, #faf9fc);
+    border: 1px solid #e0d4e8;
+    padding: 12px 28px;
+    border-radius: 60px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.article-link i {
+    color: #9b4d96;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.article-link:hover {
+    background: linear-gradient(135deg, #9b4d96, #c2185b);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(155,77,150,0.25);
+}
+
+.article-link:hover i {
+    color: white;
+}
+
+/* ===== СТАТЬИ ===== */
+.articles-section {
+    padding: 60px 0;
+    background: #faf9fc;
+}
+
+.article-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Карточка статьи */
+.article-card {
+    background: white;
+    border-radius: 32px;
+    margin-bottom: 60px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+    scroll-margin-top: 120px;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(155,77,150,0.12);
+}
+
+/* Изображение статьи */
+.article-image {
+    height: 380px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.article-image .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.5));
+    padding: 40px 40px 20px;
+}
+
+.article-category {
+    display: inline-block;
+    background: rgba(155,77,150,0.9);
+    color: white;
+    padding: 5px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Содержание статьи */
+.article-content {
+    padding: 40px;
+}
+
+.article-header {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f0e6f0;
+    padding-bottom: 20px;
+}
+
+.article-header h2 {
+    font-size: 32px;
+    font-family: 'Playfair Display', serif;
+    color: #2d2d2d;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: #888;
+    font-size: 14px;
+}
+
+.article-meta i {
+    margin-right: 6px;
+    color: #9b4d96;
+}
+
+.article-body {
+    line-height: 1.8;
+    color: #444;
+}
+
+.article-body p {
+    margin-bottom: 20px;
+}
+
+.article-body h3 {
+    font-size: 22px;
+    margin: 30px 0 15px;
+    color: #9b4d96;
+}
+
+.article-body ul, .article-body ol {
+    margin: 20px 0 20px 30px;
+}
+
+.article-body li {
+    margin-bottom: 10px;
+}
+
+.highlight-box {
+    background: linear-gradient(135deg, #f3e5f5, #ffffff);
+    border-left: 4px solid #9b4d96;
+    padding: 20px 25px;
+    border-radius: 20px;
+    margin: 25px 0;
+}
+
+.highlight-box i {
+    color: #9b4d96;
+    margin-right: 10px;
+}
+
+/* Кнопка "Наверх" */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #9b4d96, #c2185b);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(155,77,150,0.3);
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(155,77,150,0.4);
+}
+
+.back-to-top.show {
+    display: flex;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .blog-hero h1 { font-size: 36px; }
+    .articles-links { gap: 12px; }
+    .article-link { padding: 8px 18px; font-size: 13px; }
+    .article-image { height: 250px; }
+    .article-content { padding: 25px; }
+    .article-header h2 { font-size: 24px; }
+    .article-body h3 { font-size: 20px; }
+}
+
+@media (max-width: 480px) {
+    .articles-links { flex-direction: column; align-items: stretch; }
+    .article-link { justify-content: center; }
+    .article-image { height: 200px; }
+    .article-content { padding: 20px; }
+}
+
+/* Анимация при скролле к статье */
+@keyframes highlightPulse {
+    0% { box-shadow: 0 0 0 0 rgba(155,77,150,0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(155,77,150,0); }
+    100% { box-shadow: 0 0 0 0 rgba(155,77,150,0); }
+}
+
+.article-highlight {
+    animation: highlightPulse 0.8s ease-out;
+}
