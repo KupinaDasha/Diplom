@@ -1,0 +1,245 @@
+/* contacts.css — стили страницы контактов */
+
+/* Герой секция */
+.contacts-hero {
+    text-align: center;
+    padding: 40px 0 20px;
+}
+.contacts-hero h1 {
+    font-size: 42px;
+    font-family: 'Playfair Display', serif;
+}
+.subtext {
+    color: #777;
+    max-width: 600px;
+    margin: 10px auto 0;
+}
+
+/* Обертка с контактами */
+.contacts-wrapper {
+    padding: 40px 0;
+}
+.contacts-grid {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.contacts-info {
+    flex: 1.2;
+    min-width: 280px;
+}
+.contacts-form {
+    flex: 1;
+    min-width: 280px;
+}
+
+/* Карточки информации */
+.info-card {
+    background: white;
+    border-radius: 28px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.info-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(155,77,150,0.12);
+}
+.info-card i {
+    font-size: 28px;
+    color: #9b4d96;
+    margin-bottom: 16px;
+}
+.info-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.info-card p {
+    color: #555;
+    margin-bottom: 8px;
+}
+.info-card .small {
+    font-size: 13px;
+    color: #888;
+}
+.work-hours {
+    color: #9b4d96;
+    font-weight: 500;
+    margin-top: 12px;
+}
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+}
+.social-links a {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9b4d96;
+    font-size: 20px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.social-links a:hover {
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Форма обратной связи */
+.contacts-form {
+    background: white;
+    border-radius: 32px;
+    padding: 32px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+.contacts-form h3 {
+    margin-bottom: 24px;
+    font-size: 24px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #e0d4e8;
+    border-radius: 60px;
+    font-family: inherit;
+    transition: 0.2s;
+}
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #9b4d96;
+    box-shadow: 0 0 0 2px rgba(155,77,150,0.1);
+}
+.form-group textarea {
+    border-radius: 24px;
+    resize: vertical;
+}
+.btn-submit {
+    width: 100%;
+    background: linear-gradient(135deg, #9b4d96, #c2185b);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 60px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(155,77,150,0.3);
+}
+a {
+    text-decoration: none;
+    color: #9b4d96;
+}
+.privacy-note {
+    font-size: 12px;
+    color: #999;
+    text-align: center;
+    margin-top: 16px;
+}
+
+/* Карта */
+.map-section {
+    padding: 40px 0 60px;
+}
+.map-card {
+    background: white;
+    border-radius: 32px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+.map-card h3 {
+    padding: 24px 24px 0;
+    margin-bottom: 16px;
+}
+.map-address-detail {
+    padding: 24px;
+    background: #faf9fc;
+}
+.address-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #444;
+}
+.address-row i {
+    width: 24px;
+    color: #9b4d96;
+    font-size: 16px;
+    margin-top: 2px;
+}
+.address-row strong {
+    color: #333;
+}
+
+/* FAQ секция */
+.faq-section {
+    padding: 40px 0 80px;
+}
+.faq-section h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+.faq-item {
+    background: white;
+    padding: 18px 22px;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    transition: 0.3s;
+}
+.faq-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(155,77,150,0.1);
+}
+.faq-item i {
+    font-size: 24px;
+    color: #9b4d96;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .contacts-grid {
+        flex-direction: column;
+    }
+    .contacts-hero h1 {
+        font-size: 32px;
+    }
+    .map-card h3 {
+        font-size: 20px;
+    }
+    .address-row {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+    .info-card {
+        padding: 18px;
+    }
+    .contacts-form {
+        padding: 24px;
+    }
+}
